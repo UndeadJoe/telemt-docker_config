@@ -1,0 +1,29 @@
+# === General Settings ===
+[general]
+ad_tag = "ваш_тег_от_MTProxybot"
+
+[general.modes]
+classic = false
+secure = false
+tls = true
+
+# === Anti-Censorship & Masking ===
+[censorship]
+tls_domain = "yandex.ru"
+
+[access.users]
+# format: "username" = "32_hex_chars_secret"
+hello = "ваш_хеш"
+
+[[server.listeners]]
+ip = "0.0.0.0"
+port = 443
+
+[server]
+metrics_port = 909
+metrics_whitelist = ["127.0.0.1", "::1"]
+
+[[upstreams]]
+type = "direct"
+weight = 1
+enabled = true
